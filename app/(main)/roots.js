@@ -102,8 +102,8 @@ export function startRoots(root) {
     G.parts = parts;
 
     // --- above-ground plant ---
-    // Height capped to the viewport so a taller (stacked) hero doesn't grow the plant into the feed.
-    const B = rng(S.crop === 'grass' ? 11 : 23), sc = size * (narrow ? 0.7 : 1), hh = Math.min(gy, window.innerHeight) * sc;
+    // Height capped to the viewport so a taller (stacked) hero doesn't grow the plant into the feed; 1.8 = shoots taller than the shrunken roots.
+    const B = rng(S.crop === 'grass' ? 11 : 23), sc = size * (narrow ? 0.7 : 1), hh = Math.min(gy, window.innerHeight) * sc * 1.8;
     if (S.crop === 'grass') {
       G.blades = [];
       for (let i = 0; i < 26; i++) G.blades.push({ bx: ox + (B() - 0.5) * 30, h: hh * (0.2 + B() * 0.3), lean: (B() - 0.5) * 1.3, curl: (B() - 0.5) * 1.2, w: 2.5 + B() * 2.5, ph: B() * 6, c: B() });

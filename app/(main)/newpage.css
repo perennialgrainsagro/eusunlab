@@ -128,7 +128,7 @@ body:has(.newlab) { background: #1d1915; }
 .newlab .hero__body { display: flex; flex-direction: column; gap: 40px; }
 .newlab .hero__main { max-width: 620px; }
 /* stacked: the bottom margin leaves room for the plant (roots.js) to grow below the feed instead of over it */
-.newlab .hero__feed { max-width: 720px; margin-bottom: 30vh; display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 28px; }
+.newlab .hero__feed { max-width: 720px; margin-bottom: 54vh; display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 28px; }
 /* end 200px from the edge: clear of the whole fixed depth meter (right: 28px, width: 160px), shown from 820px */
 @media (min-width: 820px) { .newlab .hero__feed { margin-right: calc(200px - var(--gutter)); } }
 /* side by side from the width where the feed still fits two columns there */
